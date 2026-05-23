@@ -1,0 +1,28 @@
+{
+  "horizon": [
+    "2019-01-01",
+    "2023-12-01"
+  ],
+  "n_installments": 60,
+  "total_invested_rs": 300000.0,
+  "strategies": {
+    "model_top10_regular": {
+      "xirr_pct": 25.198801807538047,
+      "final_corpus_rs": 558505.7698023618
+    },
+    "naive_all_regular": {
+      "xirr_pct": 19.650257025050323,
+      "final_corpus_rs": 488646.5981225206
+    },
+    "all_direct": {
+      "xirr_pct": 20.78548561150192,
+      "final_corpus_rs": 502270.9503162748
+    },
+    "nifty500_buy_hold": {
+      "xirr_pct": 18.158788523801654,
+      "final_corpus_rs": 471249.12501854665
+    }
+  },
+  "model_alpha_vs_naive_pp": 5.548544782487724,
+  "model_alpha_vs_direct_pp": 4.413316196036128
+}

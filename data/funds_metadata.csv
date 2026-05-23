@@ -1,0 +1,206 @@
+fund_id,scheme_name_regular,scheme_name_direct,amc,category,benchmark,expense_ratio_direct,expense_ratio_regular,expense_gap_pct,inception_aum_cr,current_aum_cr,fund_age_years,manager_tenure_years_at_start,latent_skill_alpha_pct,beta_mean
+F0001,SBI Equity Fund - Regular Plan - Growth,SBI Equity Fund - Direct Plan - Growth,SBI,Large Cap,NIFTY50,0.59,1.91,1.32,5385.0,5589.7,7.9,4.6,0.69,0.9552824558048972
+F0002,Tata Equity Fund - Regular Plan - Growth,Tata Equity Fund - Direct Plan - Growth,Tata,Large Cap,NIFTY50,0.59,1.34,0.75,2773.2,2814.4,7.8,1.8,-0.18,0.9376376414344958
+F0003,PGIM India Equity Fund - Regular Plan - Growth,PGIM India Equity Fund - Direct Plan - Growth,PGIM India,Large Cap,NIFTY50,0.43,1.4,0.97,1667.2,2803.2,5.7,5.6,0.54,0.9408842033876099
+F0004,IDFC Large Cap Fund - Regular Plan - Growth,IDFC Large Cap Fund - Direct Plan - Growth,IDFC,Large Cap,NIFTY50,0.45,1.6,1.15,3710.9,4411.2,9.2,6.2,0.32,0.9678876439019746
+F0005,Quant Top 100 Fund - Regular Plan - Growth,Quant Top 100 Fund - Direct Plan - Growth,Quant,Large Cap,NIFTY50,0.3,1.56,1.26,2149.2,3856.6,5.9,1.0,0.05,0.8807335107445405
+F0006,PGIM India Large Cap Fund - Regular Plan - Growth,PGIM India Large Cap Fund - Direct Plan - Growth,PGIM India,Large Cap,NIFTY50,0.67,1.91,1.24,1334.8,2198.0,12.5,6.4,-0.06,0.9346956540094707
+F0007,Baroda BNP Paribas Large Cap Growth Fund - Regular Plan - Growth,Baroda BNP Paribas Large Cap Growth Fund - Direct Plan - Growth,Baroda BNP Paribas,Large Cap,NIFTY50,0.45,1.05,0.6,2308.8,3283.3,6.1,4.6,0.55,0.9865420190045928
+F0008,DSP Top 100 Fund - Regular Plan - Growth,DSP Top 100 Fund - Direct Plan - Growth,DSP,Large Cap,NIFTY50,0.31,0.94,0.63,311.3,430.5,8.1,5.9,0.45,0.942121161239246
+F0009,Kotak Top 100 Fund - Regular Plan - Growth,Kotak Top 100 Fund - Direct Plan - Growth,Kotak,Large Cap,NIFTY50,0.71,1.59,0.88,313.5,318.4,10.1,1.2,-0.01,0.9214988823150859
+F0010,Nippon India Equity Fund - Regular Plan - Growth,Nippon India Equity Fund - Direct Plan - Growth,Nippon India,Large Cap,NIFTY50,0.59,1.39,0.8,340.2,578.2,2.2,3.2,0.33,0.8343153716489236
+F0011,HDFC Equity Fund - Regular Plan - Growth,HDFC Equity Fund - Direct Plan - Growth,HDFC,Large Cap,NIFTY50,0.77,1.71,0.94,1386.5,1856.1,4.0,11.8,0.32,1.0168088996731663
+F0012,PGIM India Bluechip Fund - Regular Plan - Growth,PGIM India Bluechip Fund - Direct Plan - Growth,PGIM India,Large Cap,NIFTY50,0.37,1.45,1.08,821.7,839.1,3.0,1.8,0.08,0.8687536735033966
+F0013,Franklin India Equity Fund - Regular Plan - Growth,Franklin India Equity Fund - Direct Plan - Growth,Franklin India,Large Cap,NIFTY50,0.35,1.34,0.99,45371.5,59673.0,1.4,5.7,-0.26,0.9010322560752153
+F0014,UTI Bluechip Fund - Regular Plan - Growth,UTI Bluechip Fund - Direct Plan - Growth,UTI,Large Cap,NIFTY50,0.84,2.1,1.26,1290.6,1494.6,5.8,1.6,0.36,0.9604219617178308
+F0015,DSP Bluechip Fund - Regular Plan - Growth,DSP Bluechip Fund - Direct Plan - Growth,DSP,Large Cap,NIFTY50,0.9,1.66,0.76,554.5,567.9,4.6,2.2,-0.31,0.980796077288469
+F0016,L&T Frontline Equity Fund - Regular Plan - Growth,L&T Frontline Equity Fund - Direct Plan - Growth,L&T,Large Cap,NIFTY50,0.47,1.86,1.39,2919.4,3088.0,3.2,2.9,1.08,0.9405089339112094
+F0017,SBI Frontline Equity Fund - Regular Plan - Growth,SBI Frontline Equity Fund - Direct Plan - Growth,SBI,Large Cap,NIFTY50,0.51,1.75,1.24,685.1,1104.2,18.1,8.9,-0.49,1.0820742345785
+F0018,ICICI Prudential Equity Fund - Regular Plan - Growth,ICICI Prudential Equity Fund - Direct Plan - Growth,ICICI Prudential,Large Cap,NIFTY50,0.4,1.11,0.71,5973.1,10443.5,11.6,1.5,0.2,0.9770059639039146
+F0019,Aditya Birla Sun Life Top 100 Fund - Regular Plan - Growth,Aditya Birla Sun Life Top 100 Fund - Direct Plan - Growth,Aditya Birla Sun Life,Large Cap,NIFTY50,0.39,1.55,1.16,132.5,154.4,3.4,4.0,0.01,0.8438885825808349
+F0020,Quant Bluechip Fund - Regular Plan - Growth,Quant Bluechip Fund - Direct Plan - Growth,Quant,Large Cap,NIFTY50,0.38,1.76,1.38,973.3,1011.3,10.9,3.2,0.11,0.93209129464956
+F0021,Sundaram Frontline Equity Fund - Regular Plan - Growth,Sundaram Frontline Equity Fund - Direct Plan - Growth,Sundaram,Large Cap,NIFTY50,0.71,1.36,0.65,1478.7,2015.4,21.2,4.9,0.04,0.9027434388829211
+F0022,Parag Parikh Bluechip Fund - Regular Plan - Growth,Parag Parikh Bluechip Fund - Direct Plan - Growth,Parag Parikh,Large Cap,NIFTY50,0.37,1.67,1.3,582.5,824.7,3.8,0.5,1.44,0.8798511377465928
+F0023,SBI Frontline Equity Fund - Regular Plan - Growth,SBI Frontline Equity Fund - Direct Plan - Growth,SBI,Large Cap,NIFTY50,0.86,1.82,0.96,18554.5,23274.1,20.8,1.2,-0.46,0.9773244440752408
+F0024,Aditya Birla Sun Life Equity Fund - Regular Plan - Growth,Aditya Birla Sun Life Equity Fund - Direct Plan - Growth,Aditya Birla Sun Life,Large Cap,NIFTY50,0.5,1.18,0.68,2425.0,4595.4,7.4,5.7,0.07,0.9685735911701004
+F0025,Quant Bluechip Fund - Regular Plan - Growth,Quant Bluechip Fund - Direct Plan - Growth,Quant,Large Cap,NIFTY50,0.68,1.84,1.16,1287.1,2178.8,8.0,5.4,0.38,1.1751267090611826
+F0026,Kotak Top 100 Fund - Regular Plan - Growth,Kotak Top 100 Fund - Direct Plan - Growth,Kotak,Large Cap,NIFTY50,0.67,1.59,0.92,667.1,723.7,9.4,1.5,-0.78,0.986353627057149
+F0027,Kotak Large Cap Growth Fund - Regular Plan - Growth,Kotak Large Cap Growth Fund - Direct Plan - Growth,Kotak,Large Cap,NIFTY50,0.82,2.07,1.25,1408.3,1925.5,6.8,3.3,1.02,0.9310519788392252
+F0028,IDFC Frontline Equity Fund - Regular Plan - Growth,IDFC Frontline Equity Fund - Direct Plan - Growth,IDFC,Large Cap,NIFTY50,0.47,1.15,0.68,151.5,219.6,2.6,5.3,0.02,0.865768119143684
+F0029,Kotak Top 100 Fund - Regular Plan - Growth,Kotak Top 100 Fund - Direct Plan - Growth,Kotak,Large Cap,NIFTY50,0.92,2.1,1.18,11077.5,14454.7,19.9,9.2,0.66,0.9553236652687364
+F0030,ICICI Prudential Top 100 Fund - Regular Plan - Growth,ICICI Prudential Top 100 Fund - Direct Plan - Growth,ICICI Prudential,Large Cap,NIFTY50,0.78,1.51,0.73,4475.0,4623.1,12.3,3.6,0.61,0.9446437461681438
+F0031,Bandhan Large Cap Growth Fund - Regular Plan - Growth,Bandhan Large Cap Growth Fund - Direct Plan - Growth,Bandhan,Large Cap,NIFTY50,0.82,1.9,1.08,3139.9,3885.6,8.2,2.3,-0.18,0.8978149206866723
+F0032,Axis Frontline Equity Fund - Regular Plan - Growth,Axis Frontline Equity Fund - Direct Plan - Growth,Axis,Large Cap,NIFTY50,0.67,1.64,0.97,1458.5,2605.1,18.8,4.4,-0.13,0.8234724480436846
+F0033,Edelweiss Bluechip Fund - Regular Plan - Growth,Edelweiss Bluechip Fund - Direct Plan - Growth,Edelweiss,Large Cap,NIFTY50,0.73,1.66,0.93,621.6,911.3,9.2,7.4,0.35,0.9381977055807718
+F0034,UTI Bluechip Fund - Regular Plan - Growth,UTI Bluechip Fund - Direct Plan - Growth,UTI,Large Cap,NIFTY50,0.4,1.79,1.39,375.5,507.6,4.9,3.8,0.31,0.9509140844448527
+F0035,PGIM India Large Cap Growth Fund - Regular Plan - Growth,PGIM India Large Cap Growth Fund - Direct Plan - Growth,PGIM India,Large Cap,NIFTY50,0.77,2.1,1.33,1779.4,3515.5,1.7,17.1,-0.06,1.0547640547888422
+F0036,Edelweiss Equity Fund - Regular Plan - Growth,Edelweiss Equity Fund - Direct Plan - Growth,Edelweiss,Large Cap,NIFTY50,0.49,1.45,0.96,655.1,697.2,9.4,5.8,-1.09,0.9122579173089331
+F0037,Motilal Oswal Large Cap Growth Fund - Regular Plan - Growth,Motilal Oswal Large Cap Growth Fund - Direct Plan - Growth,Motilal Oswal,Large Cap,NIFTY50,0.37,1.82,1.45,466.7,816.6,9.2,4.6,-0.19,0.9657420877325565
+F0038,Quant Top 100 Fund - Regular Plan - Growth,Quant Top 100 Fund - Direct Plan - Growth,Quant,Large Cap,NIFTY50,0.89,2.03,1.14,1215.3,1314.2,1.7,3.8,-0.63,0.8957388447875858
+F0039,PGIM India Equity Fund - Regular Plan - Growth,PGIM India Equity Fund - Direct Plan - Growth,PGIM India,Large Cap,NIFTY50,0.9,2.1,1.2,5830.0,6681.3,4.8,10.1,0.15,0.9573701326747287
+F0040,SBI Large Cap Growth Fund - Regular Plan - Growth,SBI Large Cap Growth Fund - Direct Plan - Growth,SBI,Large Cap,NIFTY50,0.4,1.61,1.21,503.3,622.8,19.7,3.1,0.42,0.9879757670770561
+F0041,Kotak Dynamic Equity Fund - Regular Plan - Growth,Kotak Dynamic Equity Fund - Direct Plan - Growth,Kotak,Flexi Cap,NIFTY500,0.86,1.57,0.71,687.8,874.8,5.2,2.7,0.41,0.9561921853928844
+F0042,Nippon India Dynamic Equity Fund - Regular Plan - Growth,Nippon India Dynamic Equity Fund - Direct Plan - Growth,Nippon India,Flexi Cap,NIFTY500,0.6,1.67,1.07,4796.4,6507.2,10.0,3.2,0.81,1.1276980529053753
+F0043,Baroda BNP Paribas Flexi Cap Fund - Regular Plan - Growth,Baroda BNP Paribas Flexi Cap Fund - Direct Plan - Growth,Baroda BNP Paribas,Flexi Cap,NIFTY500,0.58,1.4,0.82,520.5,655.4,9.6,5.3,-0.63,0.8082615887010393
+F0044,Bandhan Flexi Cap Fund - Regular Plan - Growth,Bandhan Flexi Cap Fund - Direct Plan - Growth,Bandhan,Flexi Cap,NIFTY500,0.67,1.65,0.98,4486.4,6817.1,6.2,1.8,0.69,0.8860741516115985
+F0045,DSP Equity Opportunities Fund - Regular Plan - Growth,DSP Equity Opportunities Fund - Direct Plan - Growth,DSP,Flexi Cap,NIFTY500,0.68,1.79,1.11,31037.5,40831.5,8.5,4.9,0.51,0.8420517603274581
+F0046,Nippon India Multi Cap Fund - Regular Plan - Growth,Nippon India Multi Cap Fund - Direct Plan - Growth,Nippon India,Flexi Cap,NIFTY500,0.94,1.93,0.99,2211.4,3770.6,9.9,6.7,0.89,1.013554712546515
+F0047,ICICI Prudential Equity Opportunities Fund - Regular Plan - Growth,ICICI Prudential Equity Opportunities Fund - Direct Plan - Growth,ICICI Prudential,Flexi Cap,NIFTY500,0.41,1.7,1.29,294.4,300.6,5.0,10.3,-1.64,1.1620415012247403
+F0048,Franklin India Dynamic Equity Fund - Regular Plan - Growth,Franklin India Dynamic Equity Fund - Direct Plan - Growth,Franklin India,Flexi Cap,NIFTY500,0.6,1.77,1.17,161.6,277.8,7.6,3.3,0.81,0.8511627717769241
+F0049,Tata Dynamic Equity Fund - Regular Plan - Growth,Tata Dynamic Equity Fund - Direct Plan - Growth,Tata,Flexi Cap,NIFTY500,1.04,2.09,1.05,546.9,623.1,17.0,10.1,1.63,0.9458228823322695
+F0050,Franklin India Multi Cap Fund - Regular Plan - Growth,Franklin India Multi Cap Fund - Direct Plan - Growth,Franklin India,Flexi Cap,NIFTY500,0.5,1.21,0.71,788.0,1055.5,11.5,5.8,1.4,0.8413434224895832
+F0051,Nippon India Flexi Cap Fund - Regular Plan - Growth,Nippon India Flexi Cap Fund - Direct Plan - Growth,Nippon India,Flexi Cap,NIFTY500,0.95,2.07,1.12,975.8,1458.2,9.0,3.4,1.07,0.9585037937656101
+F0052,DSP Multi Cap Fund - Regular Plan - Growth,DSP Multi Cap Fund - Direct Plan - Growth,DSP,Flexi Cap,NIFTY500,0.9,2.2,1.3,1138.9,1628.6,3.9,3.3,-0.11,0.9534295128497715
+F0053,L&T Equity Opportunities Fund - Regular Plan - Growth,L&T Equity Opportunities Fund - Direct Plan - Growth,L&T,Flexi Cap,NIFTY500,0.52,1.37,0.85,2211.5,4390.9,11.0,3.7,-0.52,0.9462035812074382
+F0054,Aditya Birla Sun Life Equity Opportunities Fund - Regular Plan - Growth,Aditya Birla Sun Life Equity Opportunities Fund - Direct Plan - Growth,Aditya Birla Sun Life,Flexi Cap,NIFTY500,0.81,2.2,1.39,8006.6,8986.0,9.9,9.6,-0.31,0.8127866978573142
+F0055,ICICI Prudential Flexi Cap Fund - Regular Plan - Growth,ICICI Prudential Flexi Cap Fund - Direct Plan - Growth,ICICI Prudential,Flexi Cap,NIFTY500,0.88,1.83,0.95,579.1,661.9,3.4,5.0,1.9,0.8776086247580163
+F0056,HDFC Flexi Cap Fund - Regular Plan - Growth,HDFC Flexi Cap Fund - Direct Plan - Growth,HDFC,Flexi Cap,NIFTY500,0.43,1.68,1.25,525.1,968.1,2.1,7.4,0.12,0.857241246356308
+F0057,Canara Robeco Dynamic Equity Fund - Regular Plan - Growth,Canara Robeco Dynamic Equity Fund - Direct Plan - Growth,Canara Robeco,Flexi Cap,NIFTY500,1.0,2.2,1.2,2745.3,3095.5,3.9,0.8,-0.5,0.8393401095692627
+F0058,Edelweiss Equity Opportunities Fund - Regular Plan - Growth,Edelweiss Equity Opportunities Fund - Direct Plan - Growth,Edelweiss,Flexi Cap,NIFTY500,0.92,1.51,0.59,445.5,865.4,8.2,10.8,0.09,0.8666547652835276
+F0059,IDFC Dynamic Equity Fund - Regular Plan - Growth,IDFC Dynamic Equity Fund - Direct Plan - Growth,IDFC,Flexi Cap,NIFTY500,0.84,1.6,0.76,63.7,99.9,6.2,11.8,0.32,0.9010076158977743
+F0060,Parag Parikh Flexi Cap Fund - Regular Plan - Growth,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,Parag Parikh,Flexi Cap,NIFTY500,0.46,1.32,0.86,236.9,300.9,8.9,6.9,0.44,0.7469328394492782
+F0061,ICICI Prudential Multi Cap Fund - Regular Plan - Growth,ICICI Prudential Multi Cap Fund - Direct Plan - Growth,ICICI Prudential,Flexi Cap,NIFTY500,0.99,1.99,1.0,1199.0,1467.0,11.2,12.2,-0.09,1.0412518836831601
+F0062,Franklin India Multi Cap Fund - Regular Plan - Growth,Franklin India Multi Cap Fund - Direct Plan - Growth,Franklin India,Flexi Cap,NIFTY500,1.02,2.2,1.18,468.2,612.2,2.2,3.2,0.91,0.6635255658179433
+F0063,Kotak Equity Opportunities Fund - Regular Plan - Growth,Kotak Equity Opportunities Fund - Direct Plan - Growth,Kotak,Flexi Cap,NIFTY500,0.82,1.64,0.82,332.1,372.3,26.3,7.5,0.84,1.0016775867200791
+F0064,Parag Parikh Multi Cap Fund - Regular Plan - Growth,Parag Parikh Multi Cap Fund - Direct Plan - Growth,Parag Parikh,Flexi Cap,NIFTY500,1.05,2.2,1.15,811.0,1072.2,17.8,2.8,0.24,0.8954238499987099
+F0065,Axis Flexi Cap Fund - Regular Plan - Growth,Axis Flexi Cap Fund - Direct Plan - Growth,Axis,Flexi Cap,NIFTY500,1.02,1.66,0.64,371.5,707.0,4.3,0.5,1.37,0.8169186279728846
+F0066,L&T Multi Cap Fund - Regular Plan - Growth,L&T Multi Cap Fund - Direct Plan - Growth,L&T,Flexi Cap,NIFTY500,0.44,1.62,1.18,564.7,606.3,11.6,6.2,1.07,0.9187915349211733
+F0067,SBI Equity Opportunities Fund - Regular Plan - Growth,SBI Equity Opportunities Fund - Direct Plan - Growth,SBI,Flexi Cap,NIFTY500,0.72,1.57,0.85,3046.4,4117.1,7.5,3.1,-1.14,0.8277113558104733
+F0068,DSP Flexi Cap Fund - Regular Plan - Growth,DSP Flexi Cap Fund - Direct Plan - Growth,DSP,Flexi Cap,NIFTY500,0.61,2.0,1.39,441.6,460.3,8.3,1.5,0.41,0.935811908490511
+F0069,Bandhan Flexi Cap Fund - Regular Plan - Growth,Bandhan Flexi Cap Fund - Direct Plan - Growth,Bandhan,Flexi Cap,NIFTY500,0.42,1.07,0.65,113.0,121.9,4.0,8.3,0.62,1.0997594522434315
+F0070,Franklin India Flexi Cap Fund - Regular Plan - Growth,Franklin India Flexi Cap Fund - Direct Plan - Growth,Franklin India,Flexi Cap,NIFTY500,0.9,2.2,1.3,1649.0,1833.1,15.0,3.3,1.18,0.9642545624204053
+F0071,UTI Flexi Cap Fund - Regular Plan - Growth,UTI Flexi Cap Fund - Direct Plan - Growth,UTI,Flexi Cap,NIFTY500,0.67,1.51,0.84,3316.0,3882.7,8.4,5.4,-0.4,1.0928995340885703
+F0072,Quant Multi Cap Fund - Regular Plan - Growth,Quant Multi Cap Fund - Direct Plan - Growth,Quant,Flexi Cap,NIFTY500,0.98,2.06,1.08,920.9,1834.4,10.1,4.9,-0.41,0.9120270436143192
+F0073,Canara Robeco Dynamic Equity Fund - Regular Plan - Growth,Canara Robeco Dynamic Equity Fund - Direct Plan - Growth,Canara Robeco,Flexi Cap,NIFTY500,0.78,1.44,0.66,1943.0,2437.1,3.8,4.3,-0.0,0.9711221814547535
+F0074,DSP Equity Opportunities Fund - Regular Plan - Growth,DSP Equity Opportunities Fund - Direct Plan - Growth,DSP,Flexi Cap,NIFTY500,0.94,1.51,0.57,4169.0,5972.0,8.2,8.6,-0.25,0.9579280034365163
+F0075,Canara Robeco Equity Opportunities Fund - Regular Plan - Growth,Canara Robeco Equity Opportunities Fund - Direct Plan - Growth,Canara Robeco,Flexi Cap,NIFTY500,0.77,2.0,1.23,286.0,406.2,7.1,3.2,0.74,0.8571933916274627
+F0076,Motilal Oswal Emerging Equities Fund - Regular Plan - Growth,Motilal Oswal Emerging Equities Fund - Direct Plan - Growth,Motilal Oswal,Mid Cap,NIFTYMID150,0.79,1.95,1.16,1521.0,2509.5,17.3,1.5,1.16,0.7260014661235363
+F0077,Parag Parikh Emerging Equities Fund - Regular Plan - Growth,Parag Parikh Emerging Equities Fund - Direct Plan - Growth,Parag Parikh,Mid Cap,NIFTYMID150,1.08,1.97,0.89,1494.7,1570.1,10.1,9.4,-0.23,0.8896529699325655
+F0078,Parag Parikh Emerging Equities Fund - Regular Plan - Growth,Parag Parikh Emerging Equities Fund - Direct Plan - Growth,Parag Parikh,Mid Cap,NIFTYMID150,0.61,1.34,0.73,11434.0,16397.2,8.2,3.2,0.76,1.0238569367171402
+F0079,DSP Midcap Opportunities Fund - Regular Plan - Growth,DSP Midcap Opportunities Fund - Direct Plan - Growth,DSP,Mid Cap,NIFTYMID150,0.9,1.82,0.92,3271.0,5783.7,13.3,3.1,1.12,1.0203899751926522
+F0080,UTI Emerging Equities Fund - Regular Plan - Growth,UTI Emerging Equities Fund - Direct Plan - Growth,UTI,Mid Cap,NIFTYMID150,0.75,2.16,1.41,329.9,556.4,8.4,1.0,1.65,0.9311667501472929
+F0081,ICICI Prudential Midcap Opportunities Fund - Regular Plan - Growth,ICICI Prudential Midcap Opportunities Fund - Direct Plan - Growth,ICICI Prudential,Mid Cap,NIFTYMID150,0.71,1.3,0.59,349.2,539.4,1.9,7.0,0.84,0.967589586371044
+F0082,UTI Emerging Equities Fund - Regular Plan - Growth,UTI Emerging Equities Fund - Direct Plan - Growth,UTI,Mid Cap,NIFTYMID150,1.09,2.3,1.21,261.4,476.6,9.5,1.4,0.44,0.775520856486755
+F0083,Edelweiss Midcap Opportunities Fund - Regular Plan - Growth,Edelweiss Midcap Opportunities Fund - Direct Plan - Growth,Edelweiss,Mid Cap,NIFTYMID150,0.88,1.58,0.7,1298.4,1893.7,5.1,3.2,1.31,1.0267630046384002
+F0084,SBI Emerging Equities Fund - Regular Plan - Growth,SBI Emerging Equities Fund - Direct Plan - Growth,SBI,Mid Cap,NIFTYMID150,1.01,1.75,0.74,505.4,856.9,3.2,15.0,-0.18,1.0276439960018589
+F0085,ICICI Prudential Midcap Opportunities Fund - Regular Plan - Growth,ICICI Prudential Midcap Opportunities Fund - Direct Plan - Growth,ICICI Prudential,Mid Cap,NIFTYMID150,0.7,1.89,1.19,7034.3,7251.8,16.7,10.7,0.54,0.994307103335287
+F0086,HDFC Emerging Equities Fund - Regular Plan - Growth,HDFC Emerging Equities Fund - Direct Plan - Growth,HDFC,Mid Cap,NIFTYMID150,0.86,1.85,0.99,1092.9,1474.9,8.4,5.6,1.28,1.1776872797123996
+F0087,Axis Mid Cap Fund - Regular Plan - Growth,Axis Mid Cap Fund - Direct Plan - Growth,Axis,Mid Cap,NIFTYMID150,0.88,1.62,0.74,1191.9,1627.1,9.1,8.0,1.32,1.0147230988348532
+F0088,Canara Robeco Midcap Opportunities Fund - Regular Plan - Growth,Canara Robeco Midcap Opportunities Fund - Direct Plan - Growth,Canara Robeco,Mid Cap,NIFTYMID150,0.66,2.1,1.44,2568.3,2862.5,3.5,5.8,2.17,1.2491504374883582
+F0089,ICICI Prudential Emerging Equities Fund - Regular Plan - Growth,ICICI Prudential Emerging Equities Fund - Direct Plan - Growth,ICICI Prudential,Mid Cap,NIFTYMID150,1.03,1.77,0.74,1123.6,2115.9,7.8,1.7,0.6,1.0909229308624921
+F0090,Motilal Oswal Mid Cap Fund - Regular Plan - Growth,Motilal Oswal Mid Cap Fund - Direct Plan - Growth,Motilal Oswal,Mid Cap,NIFTYMID150,0.64,1.76,1.12,1890.2,2363.1,3.9,6.5,0.45,1.0332575251259726
+F0091,L&T Emerging Equities Fund - Regular Plan - Growth,L&T Emerging Equities Fund - Direct Plan - Growth,L&T,Mid Cap,NIFTYMID150,0.76,1.47,0.71,3627.7,4370.8,2.9,5.5,0.56,1.0844666731303672
+F0092,Mirae Asset Emerging Equities Fund - Regular Plan - Growth,Mirae Asset Emerging Equities Fund - Direct Plan - Growth,Mirae Asset,Mid Cap,NIFTYMID150,0.77,1.98,1.21,1305.3,1585.0,8.6,5.4,1.64,0.8924855676351606
+F0093,IDFC Midcap Opportunities Fund - Regular Plan - Growth,IDFC Midcap Opportunities Fund - Direct Plan - Growth,IDFC,Mid Cap,NIFTYMID150,0.81,1.47,0.66,1628.8,2719.6,12.3,6.7,-0.34,0.91991063074917
+F0094,Bandhan Emerging Equities Fund - Regular Plan - Growth,Bandhan Emerging Equities Fund - Direct Plan - Growth,Bandhan,Mid Cap,NIFTYMID150,0.7,1.85,1.15,1157.3,1924.9,11.4,3.3,1.15,1.0539361601602686
+F0095,Canara Robeco Emerging Equities Fund - Regular Plan - Growth,Canara Robeco Emerging Equities Fund - Direct Plan - Growth,Canara Robeco,Mid Cap,NIFTYMID150,1.12,2.22,1.1,965.9,1888.0,15.3,4.2,0.37,0.9166498835210823
+F0096,IDFC Emerging Equities Fund - Regular Plan - Growth,IDFC Emerging Equities Fund - Direct Plan - Growth,IDFC,Mid Cap,NIFTYMID150,0.92,1.87,0.95,3171.4,4754.3,13.8,6.8,0.95,0.8768952777709316
+F0097,Tata Emerging Equities Fund - Regular Plan - Growth,Tata Emerging Equities Fund - Direct Plan - Growth,Tata,Mid Cap,NIFTYMID150,1.1,2.3,1.2,1895.4,3056.5,8.5,1.3,-0.47,0.9979810896784735
+F0098,L&T Mid Cap Fund - Regular Plan - Growth,L&T Mid Cap Fund - Direct Plan - Growth,L&T,Mid Cap,NIFTYMID150,0.7,1.78,1.08,1004.5,1503.5,14.9,10.8,0.79,1.0346028464417023
+F0099,Axis Emerging Equities Fund - Regular Plan - Growth,Axis Emerging Equities Fund - Direct Plan - Growth,Axis,Mid Cap,NIFTYMID150,0.63,1.88,1.25,384.3,474.6,4.3,3.5,2.12,0.9096097897914919
+F0100,UTI Emerging Equities Fund - Regular Plan - Growth,UTI Emerging Equities Fund - Direct Plan - Growth,UTI,Mid Cap,NIFTYMID150,0.59,1.26,0.67,1787.2,3038.5,6.2,4.4,-0.63,0.9467959891897144
+F0101,Invesco India Midcap Opportunities Fund - Regular Plan - Growth,Invesco India Midcap Opportunities Fund - Direct Plan - Growth,Invesco India,Mid Cap,NIFTYMID150,0.85,2.02,1.17,1640.2,2244.9,10.7,4.0,2.04,1.0536919012535149
+F0102,Kotak Mid Cap Fund - Regular Plan - Growth,Kotak Mid Cap Fund - Direct Plan - Growth,Kotak,Mid Cap,NIFTYMID150,0.95,1.82,0.87,3775.5,4191.7,16.2,1.1,2.28,0.841730139046788
+F0103,Kotak Emerging Equities Fund - Regular Plan - Growth,Kotak Emerging Equities Fund - Direct Plan - Growth,Kotak,Mid Cap,NIFTYMID150,0.64,1.98,1.34,5061.2,7047.4,4.1,3.1,0.85,0.9517004765390177
+F0104,SBI Mid Cap Fund - Regular Plan - Growth,SBI Mid Cap Fund - Direct Plan - Growth,SBI,Mid Cap,NIFTYMID150,0.94,2.23,1.29,877.8,1606.6,4.4,3.4,0.19,0.9602074669524537
+F0105,Canara Robeco Emerging Equities Fund - Regular Plan - Growth,Canara Robeco Emerging Equities Fund - Direct Plan - Growth,Canara Robeco,Mid Cap,NIFTYMID150,0.7,1.93,1.23,1423.3,1625.3,1.2,4.2,0.33,1.0628125309716814
+F0106,Edelweiss Small Cap Fund - Regular Plan - Growth,Edelweiss Small Cap Fund - Direct Plan - Growth,Edelweiss,Small Cap,NIFTYSMC250,0.71,1.42,0.71,4335.0,6224.4,9.4,4.8,1.97,1.0201875785456282
+F0107,Bandhan Microcap Fund - Regular Plan - Growth,Bandhan Microcap Fund - Direct Plan - Growth,Bandhan,Small Cap,NIFTYSMC250,1.17,1.89,0.72,397.8,435.1,2.7,3.1,0.03,1.2722438726846006
+F0108,Franklin India Small Cap Fund - Regular Plan - Growth,Franklin India Small Cap Fund - Direct Plan - Growth,Franklin India,Small Cap,NIFTYSMC250,0.63,1.72,1.09,126.9,183.1,7.6,3.8,0.16,1.0712693436897514
+F0109,Axis Smallcap Discovery Fund - Regular Plan - Growth,Axis Smallcap Discovery Fund - Direct Plan - Growth,Axis,Small Cap,NIFTYSMC250,0.8,1.86,1.06,405.6,692.1,3.0,6.6,1.55,1.0002616943577813
+F0110,SBI Smallcap Discovery Fund - Regular Plan - Growth,SBI Smallcap Discovery Fund - Direct Plan - Growth,SBI,Small Cap,NIFTYSMC250,0.91,2.3,1.39,2444.4,4447.7,3.4,14.0,2.94,0.8348442413391649
+F0111,SBI Smallcap Discovery Fund - Regular Plan - Growth,SBI Smallcap Discovery Fund - Direct Plan - Growth,SBI,Small Cap,NIFTYSMC250,0.71,1.38,0.67,666.9,828.3,4.4,2.3,1.47,0.9515291544633507
+F0112,Quant Microcap Fund - Regular Plan - Growth,Quant Microcap Fund - Direct Plan - Growth,Quant,Small Cap,NIFTYSMC250,1.2,1.84,0.64,314.8,346.0,3.5,0.6,1.04,1.0775375607661226
+F0113,Axis Microcap Fund - Regular Plan - Growth,Axis Microcap Fund - Direct Plan - Growth,Axis,Small Cap,NIFTYSMC250,0.63,1.54,0.91,3248.2,4334.9,11.1,2.6,-0.29,1.0321107758690047
+F0114,Quant Smallcap Discovery Fund - Regular Plan - Growth,Quant Smallcap Discovery Fund - Direct Plan - Growth,Quant,Small Cap,NIFTYSMC250,0.98,1.65,0.67,2525.4,3585.5,16.0,6.5,3.19,1.1662821937436199
+F0115,Quant Smallcap Discovery Fund - Regular Plan - Growth,Quant Smallcap Discovery Fund - Direct Plan - Growth,Quant,Small Cap,NIFTYSMC250,1.2,2.45,1.25,1143.7,1471.6,18.0,0.9,1.47,0.9320121377808495
+F0116,Baroda BNP Paribas Smallcap Discovery Fund - Regular Plan - Growth,Baroda BNP Paribas Smallcap Discovery Fund - Direct Plan - Growth,Baroda BNP Paribas,Small Cap,NIFTYSMC250,0.85,1.49,0.64,637.3,1013.7,12.6,8.3,1.04,0.9029520039215898
+F0117,Baroda BNP Paribas Microcap Fund - Regular Plan - Growth,Baroda BNP Paribas Microcap Fund - Direct Plan - Growth,Baroda BNP Paribas,Small Cap,NIFTYSMC250,0.99,2.14,1.15,5937.4,11434.1,10.0,10.8,1.13,1.2468098432790473
+F0118,JM Financial Smallcap Discovery Fund - Regular Plan - Growth,JM Financial Smallcap Discovery Fund - Direct Plan - Growth,JM Financial,Small Cap,NIFTYSMC250,0.62,1.84,1.22,125.6,133.7,8.3,0.5,-0.54,1.3004913174561878
+F0119,Parag Parikh Smallcap Discovery Fund - Regular Plan - Growth,Parag Parikh Smallcap Discovery Fund - Direct Plan - Growth,Parag Parikh,Small Cap,NIFTYSMC250,0.78,1.47,0.69,668.7,1126.1,12.9,0.5,0.28,0.8848508327267731
+F0120,Baroda BNP Paribas Microcap Fund - Regular Plan - Growth,Baroda BNP Paribas Microcap Fund - Direct Plan - Growth,Baroda BNP Paribas,Small Cap,NIFTYSMC250,0.84,1.48,0.64,2588.4,3778.7,1.0,7.1,2.63,0.9713467222929073
+F0121,Axis Small Cap Fund - Regular Plan - Growth,Axis Small Cap Fund - Direct Plan - Growth,Axis,Small Cap,NIFTYSMC250,1.12,2.42,1.3,2481.0,2935.8,7.0,6.3,-0.74,0.9135287612700089
+F0122,L&T Microcap Fund - Regular Plan - Growth,L&T Microcap Fund - Direct Plan - Growth,L&T,Small Cap,NIFTYSMC250,0.84,1.95,1.11,1599.0,2379.2,2.5,8.1,2.02,0.8695327580655201
+F0123,Invesco India Microcap Fund - Regular Plan - Growth,Invesco India Microcap Fund - Direct Plan - Growth,Invesco India,Small Cap,NIFTYSMC250,0.86,2.14,1.28,12048.2,16838.0,28.0,5.9,0.11,1.0814587441144452
+F0124,Kotak Smallcap Discovery Fund - Regular Plan - Growth,Kotak Smallcap Discovery Fund - Direct Plan - Growth,Kotak,Small Cap,NIFTYSMC250,1.25,2.45,1.2,2458.9,2676.4,7.5,2.2,1.8,1.0693678085484042
+F0125,HDFC Microcap Fund - Regular Plan - Growth,HDFC Microcap Fund - Direct Plan - Growth,HDFC,Small Cap,NIFTYSMC250,0.7,1.73,1.03,644.7,983.9,6.3,3.0,-1.05,0.9668438864800415
+F0126,Invesco India Small Cap Fund - Regular Plan - Growth,Invesco India Small Cap Fund - Direct Plan - Growth,Invesco India,Small Cap,NIFTYSMC250,1.23,1.86,0.63,4542.0,8060.8,12.8,8.1,-0.89,1.0710348284646567
+F0127,UTI Smallcap Discovery Fund - Regular Plan - Growth,UTI Smallcap Discovery Fund - Direct Plan - Growth,UTI,Small Cap,NIFTYSMC250,0.95,2.31,1.36,7373.0,10597.1,6.5,9.5,-1.07,1.194826088137471
+F0128,Edelweiss Small Cap Fund - Regular Plan - Growth,Edelweiss Small Cap Fund - Direct Plan - Growth,Edelweiss,Small Cap,NIFTYSMC250,1.11,2.06,0.95,491.9,807.3,10.5,11.0,3.41,0.9944500220289634
+F0129,PGIM India Microcap Fund - Regular Plan - Growth,PGIM India Microcap Fund - Direct Plan - Growth,PGIM India,Small Cap,NIFTYSMC250,1.24,2.0,0.76,942.0,1225.6,5.5,3.5,1.42,1.01876874347202
+F0130,Motilal Oswal Small Cap Fund - Regular Plan - Growth,Motilal Oswal Small Cap Fund - Direct Plan - Growth,Motilal Oswal,Small Cap,NIFTYSMC250,1.12,2.23,1.11,268.0,275.5,4.5,9.7,2.33,1.0239231061836227
+F0131,DSP Long Term Equity Fund - Regular Plan - Growth,DSP Long Term Equity Fund - Direct Plan - Growth,DSP,ELSS,NIFTY500,0.82,1.53,0.71,5677.8,9715.0,12.8,4.8,0.9,0.9156164682857972
+F0132,Motilal Oswal Tax Saver Fund - Regular Plan - Growth,Motilal Oswal Tax Saver Fund - Direct Plan - Growth,Motilal Oswal,ELSS,NIFTY500,0.56,1.56,1.0,1708.0,2402.7,1.0,3.9,1.21,0.9724532509891157
+F0133,Edelweiss ELSS Tax Saver - Regular Plan - Growth,Edelweiss ELSS Tax Saver - Direct Plan - Growth,Edelweiss,ELSS,NIFTY500,0.64,1.76,1.12,2333.1,2560.7,6.6,17.1,0.23,0.9305298279174216
+F0134,Edelweiss Long Term Equity Fund - Regular Plan - Growth,Edelweiss Long Term Equity Fund - Direct Plan - Growth,Edelweiss,ELSS,NIFTY500,0.76,1.88,1.12,19571.6,28552.7,9.9,4.5,-0.04,0.9813735359513488
+F0135,L&T Long Term Equity Fund - Regular Plan - Growth,L&T Long Term Equity Fund - Direct Plan - Growth,L&T,ELSS,NIFTY500,0.8,2.01,1.21,308.8,353.4,8.5,1.0,0.44,0.9228315585698905
+F0136,Edelweiss Tax Saver Fund - Regular Plan - Growth,Edelweiss Tax Saver Fund - Direct Plan - Growth,Edelweiss,ELSS,NIFTY500,0.57,1.98,1.41,966.3,1131.4,11.1,12.5,0.67,0.867146231299651
+F0137,Edelweiss ELSS Tax Saver - Regular Plan - Growth,Edelweiss ELSS Tax Saver - Direct Plan - Growth,Edelweiss,ELSS,NIFTY500,0.79,1.47,0.68,1659.3,2240.6,5.3,2.5,0.21,0.9690517717683923
+F0138,Sundaram Long Term Equity Fund - Regular Plan - Growth,Sundaram Long Term Equity Fund - Direct Plan - Growth,Sundaram,ELSS,NIFTY500,0.99,1.94,0.95,568.6,916.4,9.7,2.5,0.79,0.9361179769323182
+F0139,Aditya Birla Sun Life Tax Saver Fund - Regular Plan - Growth,Aditya Birla Sun Life Tax Saver Fund - Direct Plan - Growth,Aditya Birla Sun Life,ELSS,NIFTY500,0.66,1.33,0.67,2614.1,3490.3,2.3,7.8,-0.04,0.9116343049103298
+F0140,HDFC Long Term Equity Fund - Regular Plan - Growth,HDFC Long Term Equity Fund - Direct Plan - Growth,HDFC,ELSS,NIFTY500,1.1,2.2,1.1,1008.3,1365.2,14.5,3.6,0.33,0.9955553422443032
+F0141,Invesco India ELSS Tax Saver - Regular Plan - Growth,Invesco India ELSS Tax Saver - Direct Plan - Growth,Invesco India,ELSS,NIFTY500,0.84,1.89,1.05,418.4,446.8,12.3,14.6,-0.18,0.9165190159299235
+F0142,Aditya Birla Sun Life Tax Saver Fund - Regular Plan - Growth,Aditya Birla Sun Life Tax Saver Fund - Direct Plan - Growth,Aditya Birla Sun Life,ELSS,NIFTY500,0.74,1.53,0.79,5551.2,9289.3,4.7,3.4,0.72,0.8748091732532619
+F0143,L&T Long Term Equity Fund - Regular Plan - Growth,L&T Long Term Equity Fund - Direct Plan - Growth,L&T,ELSS,NIFTY500,0.74,2.04,1.3,484.9,850.6,12.7,2.2,0.18,0.8665082403289982
+F0144,Baroda BNP Paribas Long Term Equity Fund - Regular Plan - Growth,Baroda BNP Paribas Long Term Equity Fund - Direct Plan - Growth,Baroda BNP Paribas,ELSS,NIFTY500,0.64,1.44,0.8,396.5,447.6,2.5,4.7,0.3,0.9388355108706771
+F0145,Edelweiss Long Term Equity Fund - Regular Plan - Growth,Edelweiss Long Term Equity Fund - Direct Plan - Growth,Edelweiss,ELSS,NIFTY500,0.63,1.18,0.55,3383.6,6213.9,15.4,0.5,0.82,0.9292570420650811
+F0146,DSP Long Term Equity Fund - Regular Plan - Growth,DSP Long Term Equity Fund - Direct Plan - Growth,DSP,ELSS,NIFTY500,0.72,1.44,0.72,549.7,554.5,2.9,2.9,-0.05,0.9807284577081632
+F0147,PGIM India ELSS Tax Saver - Regular Plan - Growth,PGIM India ELSS Tax Saver - Direct Plan - Growth,PGIM India,ELSS,NIFTY500,1.05,1.82,0.77,367.5,502.1,15.9,4.0,0.24,0.9857271194679158
+F0148,Aditya Birla Sun Life Long Term Equity Fund - Regular Plan - Growth,Aditya Birla Sun Life Long Term Equity Fund - Direct Plan - Growth,Aditya Birla Sun Life,ELSS,NIFTY500,1.04,2.25,1.21,1564.6,2555.1,8.4,3.4,0.81,0.7800712024606532
+F0149,L&T ELSS Tax Saver - Regular Plan - Growth,L&T ELSS Tax Saver - Direct Plan - Growth,L&T,ELSS,NIFTY500,0.52,1.22,0.7,1173.6,1911.9,9.0,7.1,-1.14,0.9737555936703105
+F0150,Parag Parikh Long Term Equity Fund - Regular Plan - Growth,Parag Parikh Long Term Equity Fund - Direct Plan - Growth,Parag Parikh,ELSS,NIFTY500,0.68,1.79,1.11,2021.3,2154.1,14.6,4.1,1.11,0.9216596324987907
+F0151,Baroda BNP Paribas Long Term Equity Fund - Regular Plan - Growth,Baroda BNP Paribas Long Term Equity Fund - Direct Plan - Growth,Baroda BNP Paribas,ELSS,NIFTY500,0.99,2.21,1.22,725.4,1040.0,8.3,6.6,1.25,0.8775275294968901
+F0152,Baroda BNP Paribas Long Term Equity Fund - Regular Plan - Growth,Baroda BNP Paribas Long Term Equity Fund - Direct Plan - Growth,Baroda BNP Paribas,ELSS,NIFTY500,0.65,1.86,1.21,1091.5,1138.2,10.1,3.4,0.96,1.154825661961653
+F0153,Mirae Asset ELSS Tax Saver - Regular Plan - Growth,Mirae Asset ELSS Tax Saver - Direct Plan - Growth,Mirae Asset,ELSS,NIFTY500,0.88,1.86,0.98,5221.9,7552.8,8.0,2.3,-0.03,0.7961752862250957
+F0154,Invesco India Long Term Equity Fund - Regular Plan - Growth,Invesco India Long Term Equity Fund - Direct Plan - Growth,Invesco India,ELSS,NIFTY500,0.68,1.92,1.24,222.8,260.3,4.9,8.2,-0.57,0.8915969788278574
+F0155,L&T ELSS Tax Saver - Regular Plan - Growth,L&T ELSS Tax Saver - Direct Plan - Growth,L&T,ELSS,NIFTY500,0.53,1.39,0.86,884.5,947.7,13.1,5.0,-0.62,0.8921310255451518
+F0156,UTI Focused 25 Fund - Regular Plan - Growth,UTI Focused 25 Fund - Direct Plan - Growth,UTI,Focused,NIFTY500,0.82,2.07,1.25,27243.2,31242.3,3.6,0.7,0.77,0.9560508728466831
+F0157,SBI Focused Equity Fund - Regular Plan - Growth,SBI Focused Equity Fund - Direct Plan - Growth,SBI,Focused,NIFTY500,0.77,1.9,1.13,6099.6,6185.1,1.2,3.7,0.55,0.9439256381305463
+F0158,PGIM India Concentrated 30 Fund - Regular Plan - Growth,PGIM India Concentrated 30 Fund - Direct Plan - Growth,PGIM India,Focused,NIFTY500,0.7,1.4,0.7,205.5,362.8,5.2,8.5,1.6,0.8265416762948662
+F0159,Edelweiss Focused Equity Fund - Regular Plan - Growth,Edelweiss Focused Equity Fund - Direct Plan - Growth,Edelweiss,Focused,NIFTY500,0.96,2.08,1.12,1189.7,1621.3,2.8,4.1,1.42,0.9091488937306794
+F0160,Tata Concentrated 30 Fund - Regular Plan - Growth,Tata Concentrated 30 Fund - Direct Plan - Growth,Tata,Focused,NIFTY500,0.66,1.35,0.69,9394.6,10645.3,11.8,6.0,0.17,0.8759077838296853
+F0161,Edelweiss Focused 25 Fund - Regular Plan - Growth,Edelweiss Focused 25 Fund - Direct Plan - Growth,Edelweiss,Focused,NIFTY500,0.91,2.28,1.37,667.7,822.5,11.5,2.6,2.55,0.9377461040060018
+F0162,DSP Concentrated 30 Fund - Regular Plan - Growth,DSP Concentrated 30 Fund - Direct Plan - Growth,DSP,Focused,NIFTY500,0.9,2.06,1.16,443.1,508.5,3.4,1.6,-0.12,0.8803477103939166
+F0163,HDFC Concentrated 30 Fund - Regular Plan - Growth,HDFC Concentrated 30 Fund - Direct Plan - Growth,HDFC,Focused,NIFTY500,0.78,1.78,1.0,3713.2,6928.5,9.1,5.2,1.88,0.940498294233651
+F0164,PGIM India Focused Equity Fund - Regular Plan - Growth,PGIM India Focused Equity Fund - Direct Plan - Growth,PGIM India,Focused,NIFTY500,1.05,2.04,0.99,3877.2,7750.1,9.6,8.9,-0.74,0.9601226638139302
+F0165,Mirae Asset Concentrated 30 Fund - Regular Plan - Growth,Mirae Asset Concentrated 30 Fund - Direct Plan - Growth,Mirae Asset,Focused,NIFTY500,0.94,1.52,0.58,1002.0,1220.8,6.0,3.7,1.02,0.8849386178795199
+F0166,UTI Concentrated 30 Fund - Regular Plan - Growth,UTI Concentrated 30 Fund - Direct Plan - Growth,UTI,Focused,NIFTY500,0.64,2.01,1.37,1129.7,1806.8,1.7,4.3,0.88,0.9487194637511126
+F0167,L&T Focused Equity Fund - Regular Plan - Growth,L&T Focused Equity Fund - Direct Plan - Growth,L&T,Focused,NIFTY500,1.1,2.3,1.2,2961.6,3231.7,12.4,3.4,1.19,1.0041173833034533
+F0168,Bandhan Focused Equity Fund - Regular Plan - Growth,Bandhan Focused Equity Fund - Direct Plan - Growth,Bandhan,Focused,NIFTY500,1.09,2.3,1.21,1037.2,1377.8,3.7,7.1,1.14,0.9541543419897939
+F0169,Tata Focused Equity Fund - Regular Plan - Growth,Tata Focused Equity Fund - Direct Plan - Growth,Tata,Focused,NIFTY500,0.95,1.8,0.85,786.0,893.6,2.7,4.2,-1.06,0.8069863601072802
+F0170,Aditya Birla Sun Life Focused 25 Fund - Regular Plan - Growth,Aditya Birla Sun Life Focused 25 Fund - Direct Plan - Growth,Aditya Birla Sun Life,Focused,NIFTY500,0.69,1.4,0.71,2206.0,2386.4,10.6,3.3,0.51,0.9732714557279507
+F0171,Invesco India Focused Equity Fund - Regular Plan - Growth,Invesco India Focused Equity Fund - Direct Plan - Growth,Invesco India,Focused,NIFTY500,0.77,1.72,0.95,7629.6,9847.9,8.8,8.4,1.22,0.9559126857703883
+F0172,JM Financial Focused 25 Fund - Regular Plan - Growth,JM Financial Focused 25 Fund - Direct Plan - Growth,JM Financial,Focused,NIFTY500,0.9,2.1,1.2,264.0,431.3,12.1,1.6,1.85,1.0097340138711821
+F0173,SBI Focused Equity Fund - Regular Plan - Growth,SBI Focused Equity Fund - Direct Plan - Growth,SBI,Focused,NIFTY500,0.93,1.5,0.57,89.6,162.5,9.0,5.1,1.11,0.8438502152113316
+F0174,L&T Focused Equity Fund - Regular Plan - Growth,L&T Focused Equity Fund - Direct Plan - Growth,L&T,Focused,NIFTY500,0.65,1.24,0.59,540.4,899.7,6.0,0.9,0.18,0.9963230638130744
+F0175,Canara Robeco Focused 25 Fund - Regular Plan - Growth,Canara Robeco Focused 25 Fund - Direct Plan - Growth,Canara Robeco,Focused,NIFTY500,1.05,2.3,1.25,1013.3,1879.7,10.3,4.7,1.08,0.6091124131233228
+F0176,ICICI Prudential Pure Value Fund - Regular Plan - Growth,ICICI Prudential Pure Value Fund - Direct Plan - Growth,ICICI Prudential,Value,NIFTY500,0.92,1.85,0.93,4556.0,6188.3,3.7,3.2,-1.11,0.8944897900957711
+F0177,Canara Robeco Value Discovery Fund - Regular Plan - Growth,Canara Robeco Value Discovery Fund - Direct Plan - Growth,Canara Robeco,Value,NIFTY500,1.13,2.3,1.17,3106.5,5112.6,6.2,7.0,1.33,1.0604229104685015
+F0178,PGIM India Pure Value Fund - Regular Plan - Growth,PGIM India Pure Value Fund - Direct Plan - Growth,PGIM India,Value,NIFTY500,1.06,1.83,0.77,376.0,690.9,3.4,1.3,0.06,0.824783913193248
+F0179,Parag Parikh Pure Value Fund - Regular Plan - Growth,Parag Parikh Pure Value Fund - Direct Plan - Growth,Parag Parikh,Value,NIFTY500,0.59,1.57,0.98,1399.1,1934.7,5.2,5.0,-0.43,0.779730341409897
+F0180,Nippon India Pure Value Fund - Regular Plan - Growth,Nippon India Pure Value Fund - Direct Plan - Growth,Nippon India,Value,NIFTY500,0.62,1.97,1.35,477.8,838.3,4.9,3.4,0.53,0.8569541666538042
+F0181,IDFC Pure Value Fund - Regular Plan - Growth,IDFC Pure Value Fund - Direct Plan - Growth,IDFC,Value,NIFTY500,0.86,1.66,0.8,1279.5,2050.1,12.4,12.4,0.52,0.9488668524467307
+F0182,DSP Pure Value Fund - Regular Plan - Growth,DSP Pure Value Fund - Direct Plan - Growth,DSP,Value,NIFTY500,1.04,1.93,0.89,735.1,1336.1,9.0,2.1,-0.26,0.9390725026088896
+F0183,Quant Contra Fund - Regular Plan - Growth,Quant Contra Fund - Direct Plan - Growth,Quant,Value,NIFTY500,0.56,1.65,1.09,1047.1,2009.1,7.6,5.6,2.03,0.8334122288879564
+F0184,Bandhan Pure Value Fund - Regular Plan - Growth,Bandhan Pure Value Fund - Direct Plan - Growth,Bandhan,Value,NIFTY500,0.64,1.49,0.85,6878.6,6955.0,15.4,3.9,-0.61,0.9658797368366193
+F0185,HDFC Value Discovery Fund - Regular Plan - Growth,HDFC Value Discovery Fund - Direct Plan - Growth,HDFC,Value,NIFTY500,0.58,1.98,1.4,2157.3,2188.9,11.2,4.1,0.36,0.9129929854166074
+F0186,JM Financial Pure Value Fund - Regular Plan - Growth,JM Financial Pure Value Fund - Direct Plan - Growth,JM Financial,Value,NIFTY500,1.07,2.02,0.95,2318.0,3562.4,5.9,0.5,-0.03,0.8603086158762209
+F0187,Tata Pure Value Fund - Regular Plan - Growth,Tata Pure Value Fund - Direct Plan - Growth,Tata,Value,NIFTY500,0.67,1.83,1.16,4383.5,5978.1,13.4,1.7,1.81,0.7620850748651412
+F0188,SBI Contra Fund - Regular Plan - Growth,SBI Contra Fund - Direct Plan - Growth,SBI,Value,NIFTY500,0.89,1.63,0.74,1785.6,2044.1,3.4,1.5,2.52,0.9053785431282321
+F0189,UTI Contra Fund - Regular Plan - Growth,UTI Contra Fund - Direct Plan - Growth,UTI,Value,NIFTY500,1.11,2.21,1.1,707.5,877.2,10.0,12.6,0.22,0.8967662881304784
+F0190,ICICI Prudential Contra Fund - Regular Plan - Growth,ICICI Prudential Contra Fund - Direct Plan - Growth,ICICI Prudential,Value,NIFTY500,0.71,1.3,0.59,231.5,334.2,8.3,0.5,0.32,0.6843991993940621
+F0191,DSP Large & Mid Cap Fund - Regular Plan - Growth,DSP Large & Mid Cap Fund - Direct Plan - Growth,DSP,Large & Mid,NIFTY500,0.51,1.08,0.57,297.7,452.9,12.4,4.7,0.13,1.0067819782909657
+F0192,ICICI Prudential Equity Advantage Fund - Regular Plan - Growth,ICICI Prudential Equity Advantage Fund - Direct Plan - Growth,ICICI Prudential,Large & Mid,NIFTY500,1.0,2.2,1.2,4815.8,4829.6,13.1,4.5,-0.91,0.9856658730712261
+F0193,HDFC Large & Mid Cap Fund - Regular Plan - Growth,HDFC Large & Mid Cap Fund - Direct Plan - Growth,HDFC,Large & Mid,NIFTY500,0.88,1.46,0.58,914.0,1292.6,3.9,2.7,0.66,1.0096343034340731
+F0194,PGIM India Core Equity Fund - Regular Plan - Growth,PGIM India Core Equity Fund - Direct Plan - Growth,PGIM India,Large & Mid,NIFTY500,0.62,1.52,0.9,995.2,1324.7,9.1,4.4,0.93,0.879087401505896
+F0195,Franklin India Large & Mid Cap Fund - Regular Plan - Growth,Franklin India Large & Mid Cap Fund - Direct Plan - Growth,Franklin India,Large & Mid,NIFTY500,0.78,1.47,0.69,22787.0,25535.6,14.5,2.7,2.32,0.9924089222320047
+F0196,Sundaram Equity Advantage Fund - Regular Plan - Growth,Sundaram Equity Advantage Fund - Direct Plan - Growth,Sundaram,Large & Mid,NIFTY500,0.54,1.56,1.02,3903.3,4991.9,7.5,5.3,2.61,0.8880518454021452
+F0197,Nippon India Large & Mid Cap Fund - Regular Plan - Growth,Nippon India Large & Mid Cap Fund - Direct Plan - Growth,Nippon India,Large & Mid,NIFTY500,0.84,2.12,1.28,1106.2,1167.6,12.1,4.6,-0.34,1.0200959284699898
+F0198,Nippon India Large & Mid Cap Fund - Regular Plan - Growth,Nippon India Large & Mid Cap Fund - Direct Plan - Growth,Nippon India,Large & Mid,NIFTY500,0.83,2.03,1.2,402.8,740.5,16.2,2.7,0.97,1.2412649248238723
+F0199,Sundaram Equity Advantage Fund - Regular Plan - Growth,Sundaram Equity Advantage Fund - Direct Plan - Growth,Sundaram,Large & Mid,NIFTY500,1.07,1.9,0.83,555.3,651.3,3.4,1.6,0.54,1.0107728451638252
+F0200,Sundaram Large & Mid Cap Fund - Regular Plan - Growth,Sundaram Large & Mid Cap Fund - Direct Plan - Growth,Sundaram,Large & Mid,NIFTY500,0.87,1.73,0.86,1841.1,2395.4,7.4,0.7,2.07,1.0326098361446334
+F0201,Quant Large & Mid Cap Fund - Regular Plan - Growth,Quant Large & Mid Cap Fund - Direct Plan - Growth,Quant,Large & Mid,NIFTY500,0.69,1.47,0.78,1706.6,2225.2,8.1,0.6,-0.13,0.9423140806427204
+F0202,HDFC Core Equity Fund - Regular Plan - Growth,HDFC Core Equity Fund - Direct Plan - Growth,HDFC,Large & Mid,NIFTY500,0.83,2.2,1.37,1261.6,1270.0,11.4,2.9,1.12,1.0891686465658672
+F0203,HDFC Large & Mid Cap Fund - Regular Plan - Growth,HDFC Large & Mid Cap Fund - Direct Plan - Growth,HDFC,Large & Mid,NIFTY500,0.82,1.48,0.66,1607.8,1832.7,2.7,3.9,-0.1,0.8805956458301146
+F0204,Canara Robeco Equity Advantage Fund - Regular Plan - Growth,Canara Robeco Equity Advantage Fund - Direct Plan - Growth,Canara Robeco,Large & Mid,NIFTY500,0.47,1.52,1.05,3086.6,3623.3,10.6,16.0,-0.5,0.8676520220066696
+F0205,IDFC Large & Mid Cap Fund - Regular Plan - Growth,IDFC Large & Mid Cap Fund - Direct Plan - Growth,IDFC,Large & Mid,NIFTY500,1.03,2.2,1.17,397.6,612.2,4.7,3.3,1.24,0.8979481379351338

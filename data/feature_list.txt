@@ -1,0 +1,33 @@
+expense_ratio_direct
+expense_ratio_regular
+expense_gap_pct
+portfolio_turnover_pct
+aum_cr
+fund_age_years
+manager_tenure_years
+alpha_dir_roll4_mean
+alpha_dir_roll4_std
+alpha_reg_roll4_mean
+gross_ret_roll4_mean
+gross_ret_roll4_std
+info_ratio_lag1
+sharpe_lag1
+tracking_err_lag1
+beta_lag1
+pos_alpha_ratio_4q
+alpha_momentum
+aum_growth_qoq
+repo_rate_lag1
+cpi_yoy_lag1
+yield_slope_lag1
+gsec_10y_lag1
+fii_dii_net_cr_lag1
+usdinr_lag1
+cat_ELSS
+cat_Flexi Cap
+cat_Focused
+cat_Large & Mid
+cat_Large Cap
+cat_Mid Cap
+cat_Small Cap
+cat_Value
